@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="external.css">
+    <style> #internal css
+        h2{
+            color: red;
+            text-align: center;
+            font-style: italic;
+        }
+        body{
+            background-color: blue;
+            background-size: cover;
+            background-image: url("images/background.jpeg");
+            background-repeat: no-repeat;
+            background-position: 0%;
+            background: fixed;
+            background-blend-mode: lighten;
+            background-attachment: fixed;
+        }
+        h4{                       /*element selector */
+            border: 2px solid blue;
+            width: 200px;
+            height: 200px;
+        }
+        .form{                      /*class selector */
+            width: 200px;
+            height: 200px;
+            background-color: aqua;
+            text-align: center;
+            border: 2px solid black;
+            border-radius: 20px;
+            box-shadow: 2px yellow;
+        }
+        table,th,td,tr{                /*group selector */
+            border: 2px;
+            border-collapse: collapse;
+            color: blue;
+            background-color: aqua;
+        }
+        table,tr,th,td:hover{
+            background-color: blueviolet;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        ol,li{
+            color: aqua;
+            background-color: blue;
+            box-shadow: inset;
+            border: 2px solid green;
+            width: 200px;
+            height: 200px;
+            padding: 20px;
+            text-align: justify;
+            overflow: auto;
+        }
+        #one{
+            color: aqua;
+            text-align: center;
+            animation-name:"subhan";
+            animation-duration:10s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease;
+            animation-direction: alternate-reverse;
+        }
+        @keyframes subhan{
+            0%{background-color: aqua;}
+            25%{background-color: rgb(45, 7, 105);}
+            50%{background-color: rgb(7, 2, 2);}
+            75%{background-color: rgb(192, 11, 11);}
+        }
+        img{
+            width: 300px;
+            height: 300px;
+            border: 2px dotted blue;
+            box-shadow: 2px 2px 3px 2px red inset;
+            border-radius: 5px 2px 3px 4px;
+            float: right;
+            display: flex;
+            overflow: inherit;
+            clip-path: circle(50%);
+
+        }
+        h5{
+            text-shadow: 5px 2px rebeccapurple;
+        }
+        h5:hover{
+            cursor: auto;
+        }
+        p{
+            column-gap: 10px;
+            column-count: 3;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h1 style="color: aqua; size: 20px;">This is subhan.</h1>  #inline CSS
+        <h2>I'm from rajampet.</h2>
+        <h3>Full stack developer.</h3>
+        <h4>Draw a border to the text.</h4>
+        <div class="form">
+            <form>
+                <label>Username:</label>
+                <input type="text" name="t1"  placeholder="enter the name"required/>
+                <label>Password:</label>
+                <input type="password" name="t2" placeholder="enter the password" min="8" required/>
+            </form>
+        </div>
+        <div class="table">
+            <table border="2">
+                <tr>
+                    <th>name</th>
+                    <th>age</th>
+                    <th>gender</th>
+                </tr>
+                <tr>
+                    <td>subhan</td>
+                     <td>22</td>
+                      <td>male</td>
+                </tr>
+                <tr>
+                    <td>sami</td>
+                     <td>22</td>
+                      <td>male</td>
+                </tr>
+                <tr>
+                    <td>venky</td>
+                     <td>22</td>
+                      <td>male</td>
+                </tr>
+            </table>
+        </div>
+        <ol type="I">
+            <li>C</li>
+             <li>PYTHON</li>
+             <li>JAVA</li>
+             <li>DEVOPS</li>
+        </ol>
+        <div>
+            <h1 id="one">subhan</h1>
+            <h1 id="two">shushank</h1>
+            <h1 id="three">Ravoof</h1>
+        </div>
+        <img src="images/background.jpeg">
+        <header class="header">
+            <nav>
+                <h2>Welcome to hyd</h2>
+                <a href="www.google.com">google</a>
+                <a href="www.youtube.com">youtube</a>
+            </nav>
+        </header>
+        <h5>mouse over here</h5>
+        <p>enter any para</p>
+    </section>
+</body>
+</html>

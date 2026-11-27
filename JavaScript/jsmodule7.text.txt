@@ -1,0 +1,341 @@
+Input and Output Methods
+===========================
+1. What is Input and Output in JavaScript?
+In programming, Input means receiving data from the user, and Output means displaying the result to the user.
+
+Let's understand with a real-world example.
+
+Suppose we are developing a Student Registration System.
+1. The user enters their name.
+2. The user enters their age.
+3. JavaScript receives the information.
+4. JavaScript displays the student details.
+
+
+example:
+let name = "Rahul";
+
+console.log(name);
+
+output:  Rahul
+
+Here:
+- "Rahul" is the input value assigned to the variable.
+- console.log() displays the output.
+
+
+2. Types of Input and Output Methods
+JavaScript provides several methods to receive and display information.
+Method	                Purpose
+=====================================================  
+prompt()	        Takes input from the user
+alert()	            Displays a popup message
+confirm()	        Takes OK or Cancel confirmation
+console.log()	    Displays output in browser console
+console.error()	    Displays error messages
+console.warn()	    Displays warning messages
+document.write()	Writes content into an HTML document
+innerHTML	        Displays HTML content on a webpage
+textContent	        Displays text on a webpage
+
+=======================================
+3. prompt() – Taking Input from User
+The prompt() method is used to take input from the user through a popup dialog box.
+
+Syntax:
+prompt("Enter your name");
+
+example:
+let name = prompt("Enter your name");
+
+console.log(name);
+
+output: Rahul
+
+Example 2: Taking Age from User
+
+let age = prompt("Enter your age");
+
+console.log(age);
+
+output : 25
+
+
+Important concept: prompt() returns a string.
+
+Even if the user enters a number, JavaScript initially receives it as a string.
+
+Example:
+
+let age = prompt("Enter your age");
+
+console.log(age);
+console.log(typeof age);
+
+
+Example 3: Convert String Input into Number
+We can use Number() to convert the input into a number.
+
+let age = Number(prompt("Enter your age"));
+
+console.log(age);
+console.log(typeof age);
+
+
+output:
+
+25
+number
+
+==========================
+Other conversion methods:
+============================
+
+let a = Number("100");
+let b = parseInt("100");
+let c = parseFloat("100.50");
+
+console.log(a);
+console.log(b);
+console.log(c);
+
+output:
+
+100
+100
+100.5
+
+
+4. alert() – Displaying Popup Messages
+The alert() method displays a message in a popup dialog box.
+
+Syntax:
+alert("Your message");
+
+example:
+alert("Welcome to JavaScript");
+
+
+Example 2: Display Student Name
+
+let name = "Rahul";
+
+alert("Welcome " + name);
+
+
+Example 3: Display Calculation Result
+
+let a = 10;
+let b = 20;
+
+let result = a + b;
+
+alert("Addition is: " + result);
+
+Remember: alert() displays a message but does not collect text input
+
+
+5. confirm() – Taking Confirmation from User
+The confirm() method displays a popup with two buttons:
+- OK
+- Cancel
+It returns a Boolean value.
+- OK → true
+- Cancel → false
+
+Syntax: confirm("Are you sure?");
+
+example: 
+
+let result = confirm("Do you want to continue?");
+
+console.log(result); 
+
+If the user clicks OK: true
+
+If the user clicks Cancel: false
+
+Practical Example: Delete Confirmation
+
+let answer = confirm("Are you sure you want to delete?");
+
+if (answer === true) {
+    console.log("Record Deleted Successfully");
+} else {
+    console.log("Delete Operation Cancelled");
+}
+
+
+6. console.log() – Displaying Output in Console
+console.log() is used to display information in the browser's Developer Console.
+
+It is one of the most frequently used methods in JavaScript.
+
+Syntax:
+
+console.log(value);
+
+example:
+
+let name = "Rahul";
+let age = 25;
+let salary = 30000;
+
+console.log(name);
+console.log(age);
+console.log(salary);
+
+output:
+Rahul
+25
+30000
+
+Display Multiple Values:
+--------------------------
+let a = 10;
+let b = 20;
+
+console.log("First Number:", a);
+console.log("Second Number:", b);
+console.log("Addition:", a + b);
+
+
+output:
+
+First Number: 10
+Second Number: 20
+Addition: 30
+
+
+6.1 console.error()
+Used to display error messages in the console.
+
+console.error("Something went wrong!");
+
+
+6.2 console.warn()
+Used to display warning messages.
+
+console.warn("Please check your input!");
+
+6.3 console.table()
+Used to display arrays and objects in tabular format.
+
+let students = [
+    { name: "Rahul", age: 22, marks: 85 },
+    { name: "Amit", age: 23, marks: 90 },
+    { name: "Priya", age: 21, marks: 95 }
+];
+
+console.table(students);
+
+
+
+7. document.write() – Displaying Output in HTML
+The document.write() method writes content directly into an HTML document.
+
+Syntax:
+document.write("Hello JavaScript");
+
+example:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Write</title>
+</head>
+<body>
+
+    <script>
+        document.write("Welcome to JavaScript");
+    </script>
+
+</body>
+</html>
+
+
+Example 2: Display Calculation
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <script>
+        let a = 10;
+        let b = 20;
+
+        let result = a + b;
+
+        document.write("Addition: " + result);
+    </script>
+
+</body>
+</html>
+
+
+8. innerHTML – Displaying Output on Webpage
+innerHTML is used to insert HTML content inside an HTML element.
+
+For example, we can display JavaScript output inside a paragraph, heading, or div.
+
+Syntax: document.getElementById("idName").innerHTML = "Content";
+
+Example 1: Display Text on Webpage
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inner HTML</title>
+</head>
+<body>
+
+    <h2>JavaScript Output</h2>
+
+    <p id="result"></p>
+
+    <script>
+        document.getElementById("result").innerHTML =
+            "Welcome to JavaScript";
+    </script>
+
+</body>
+</html>
+
+
+example:Display HTML Elements
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <div id="result"></div>
+
+    <script>
+        document.getElementById("result").innerHTML =
+            "<h2>Hello Student</h2><p>Welcome to class</p>";
+    </script>
+
+</body>
+</html>
+
+
+9. textContent – Displaying Plain Text
+textContent is used to insert or retrieve plain text inside an HTML element.
+
+Unlike innerHTML, it does not interpret HTML tags.
+
+Example:
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2 id="result"></h2>
+
+    <script>
+        document.getElementById("result").textContent =
+            "Welcome to JavaScript";
+    </script>
+
+</body>
+</html>

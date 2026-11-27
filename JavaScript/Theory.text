@@ -1,0 +1,418 @@
+/*                                     Java Script                                                  */
+-It is a Scripting Language.
+-It is a object based programming language.
+-It is a weekly typed checking language.
+-It requires browser window for execution.
+-We cant run individually.
+-It is a easy language.
+
+
+
+/*Advantages of Js*/
+-It is easy to learn and easy to use.
+-It is used to create interactive webpages.
+-It is used to display dialog boxes and pop-up boxes.
+-It is used to perform client side form validation.
+-It is used to create dynamic webpages.
+-It supports date and time.
+-It supports objects like string,array and objects.
+
+
+Syntax:-
+To write to javascript code we need to use <script> tag
+example
+//  <script setup>
+//     .....
+//     ....
+//     .....
+//     </script> 
+
+
+
+/* output statement in javascript */
+there are 2 types :-
+-document.write() // It will display the output in browser.
+-console.log()    // It will display the output in console browser (F12)
+
+
+
+/* JavaScript Variables */
+-A name which is given to a memory location is called variable. the purpose of a variable is used to
+store the data.
+-In javascript there are two Variables. They are :
+   *Local variable   // It is declare the function inside the block or function.
+   *Global variable  // It is declare the function outside the block or function.
+
+
+
+/* JavaScript Datatypes */
+-In JavaScript there are two Datatypes
+  -premitive Datatypes
+  -Non-premitive Datatypes
+premitive Datatypes:
+-Integer
+-float
+-string
+-null
+-undefined
+
+Non-premitive Datatypes:
+-function
+-objects
+-Array
+
+/*javascript object */
+-A JavaScript object is an entity which is having states and behaviours.
+-In general, js is a collection of properties and functions
+-Javascript is a object based language because everything is present in objects.
+-Javascript is a template based but not class based.We don't need to create a class to get the object.
+We can create object directly.
+-There are three ways to create javascript objects.
+
+1.By using Object literal.
+
+2.By creating instance of an Object i.e using new keyword.
+
+3.By using Object constructor i.e using new keyword.
+
+
+
+/*javascript if-else statements */
+-There are 3 types of javascript if else statements.
+
+1.If statement.
+
+2.if-else statement.
+
+3.If-else-if statement.
+
+
+
+/* loops in javascript */
+-There are 4 types of loops in javascript.there are:
+
+1.Do while loop
+
+2.while loops
+
+3.for loops
+
+4.for in loops
+
+
+
+/* javascript functions */
+-function is a block of scope and perform particular task.
+-functions are designed to maintain business logic.
+-to declare function we have to use function keyword.
+-there are three types of functions are there 
+
+1.named function
+
+2.Anonymous function
+
+3.Arrow function
+
+
+
+/* javascript array */
+-In javascript,array is an object which contains similar elements.
+-There are three ways to create an array in javascript
+
+1.By using array literal.
+
+2.By creating instance of an array.
+
+3.By creating array constructor.
+
+
+
+/*javascript strings */
+-In javascript,string is an object which contains collection of characters.
+-There are two ways to create a string in javascript.
+
+1.By using string literal.
+
+2.By using instance of a string.
+
+
+BOM (Browser Object Model)      
+===========================
+The Browser Object Model is used to interact with browser.
+
+The default object for a browser is window object.It means we can call all the functions by using window or directly.
+
+ex:
+	window.alert("Welcome to JavaScript");
+
+	or
+
+	alert("Welcome to JavaScript");
+
+
+window object
+====================
+It is used to create a window on a browser.
+
+A window object is created automically by the browser.
+
+A "window" is a object of browser but not javascript.
+
+Javascript objects are String,Array,Date and etc.
+
+A "window" object is used to write programming related to browser.
+
+With the help of window object we can perform following activities very easily.
+
+1)It display dialog boxes and pop boxes.
+
+2)We can find width and height of a browser.
+
+3)We can move or resize the browser.
+
+4)Scroll to the browser.
+
+5)Get URL,hostname,protocol and etc of a browser.
+
+6)We can get javascript history.
+
+1)alert()
+==============
+It will display alert dialog box.It has message with ok button.
+
+ex:
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>HUB</title>
+	</head>
+	<body>
+			<script type="text/javascript">
+				function f1()
+				{
+					alert("Welcome to JavaScript");
+				}
+
+			</script>
+
+			<button onclick="f1()">click</button>
+	</body>
+</html>
+
+2)conform()
+----------------
+It will dispaly conform dialog box.It has message with ok button and cancel button.
+
+ex:
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>HUB</title>
+	</head>
+	<body>
+			<script type="text/javascript">
+				function f1()
+				{
+					var v=confirm("Do you wants to delete ?");
+					if(v==true)
+					{
+						alert("ok");
+					}
+					else
+					{
+						alert("cancel");
+					}
+				}	
+			</script>
+
+			<button onclick="f1()">delete</button>
+	</body>
+</html>
+
+3)prompt()
+---------------
+It will display prompt dialog box.It contains message with textfield.
+
+ex:
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Talent</title>
+	</head>
+	<body>
+			<script type="text/javascript">
+				function f1()
+				{
+					var v=prompt("Who are you?");
+					alert("Welcome :"+v);	
+				}	
+			</script>
+
+			<button onclick="f1()">click</button>
+	</body>
+</html>
+
+innerWidth and innerHeight
+============================
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Talent</title>
+	</head>
+	<body>
+			<script type="text/javascript">
+				var w=window.innerWidth;
+				var h=window.innerHeight;
+				document.writeln("Width :"+w+"<br>");
+				document.writeln("Height :"+h+"<br>");
+			</script>
+
+			
+	</body>
+</html>
+
+
+
+window.open()
+--------------
+
+ex:1
+-----
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Talent</title>
+	</head>
+	<body>
+			<script type="text/javascript">
+				function openWindow()
+				{
+					window.open("http://www.google.com");	
+				}
+			</script>
+
+			<button onclick="openWindow()">open a new window</button>
+	</body>
+</html>
+
+
+
+localStorage
+================
+A localStorage properties allows us to save key/value pairs in a browser window.
+
+A localStorage allows us to store the data with no-expiry.It means our data will not be 
+delete even if we close the browser.It will be present for next day.
+
+A localStorage is a read-only.
+
+To add the data in a localStorage we need to use setItem(key,value) function.
+
+To read the data from localStorage we need to use getItem(key) function.
+
+To remove perticular data from localStorage we need to use removeItem(key) function.
+
+To remove all the data from localStorage we need to use clear() function.
+
+ex:
+------
+<!DOCTYPE html>
+<html>
+<head>
+	<!-- page title -->
+	<title>kapil</title>
+</head>
+<body>
+		<script type="text/javascript">
+			//set the items
+			localStorage.setItem("FirstName","Alan");
+			localStorage.setItem("LastName","Morries");
+
+			//reading the items
+			document.writeln(localStorage.getItem("FirstName")+"<br>");
+			document.writeln(localStorage.getItem("LastName")+"<br>");
+
+			//remove perticular item
+			localStorage.removeItem("LastName");
+
+			//remove all items
+			localStorage.clear();
+
+			//reading the items
+			document.writeln(localStorage.getItem("FirstName")+"<br>");
+			document.writeln(localStorage.getItem("LastName")+"<br>");	
+
+		</script>
+</body>
+</html>
+
+ex:2
+------
+<!DOCTYPE html>
+<html>
+<head>
+	<!-- page title -->
+	<title>TALENT</title>
+</head>
+<body>
+		<script type="text/javascript">
+			//set the items
+			localStorage.setItem("FirstName","Alan");
+			localStorage.setItem("FirstName","Morries");
+
+			//reading the items
+			document.writeln(localStorage.getItem("FirstName")+"<br>"); //Morries
+
+		</script>
+</body>
+</html>
+
+
+sessionStorage
+-------------------
+A sessionStorage properties allows us to save key/value pair in a browser window.
+
+A sessionStorage store the data with respect to one session.It means our data will be deleted
+once if we close the browser window.
+
+To add the data in a sessionStorage we need to use setItem(key,value) function.
+
+To read the data from sessionStorage we need to use getItem(key) function.
+
+To remove perticular data from sessionStorage we need to use removeItem(key) function.
+
+
+To remove all the data from sessionStorage we need to use clear() function.
+
+ex:
+---
+<!DOCTYPE html>
+<html>
+<head>
+	<!-- page title -->
+	<title>TALENT</title>
+</head>
+<body>
+		<script type="text/javascript">
+			//set the items
+			sessionStorage.setItem("Name","Alan");
+			sessionStorage.setItem("Age",29);
+
+			//reading the items
+			document.writeln(sessionStorage.getItem("Name")+"<br>");
+			document.writeln(sessionStorage.getItem("Age")+"<br>");
+
+			
+
+			//remove all items
+			sessionStorage.clear();
+
+			//reading the items
+			document.writeln(sessionStorage.getItem("Name")+"<br>");
+			document.writeln(sessionStorage.getItem("Age")+"<br>");
+
+		</script>
+</body>
+</html>

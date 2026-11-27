@@ -1,0 +1,1187 @@
+/*                                       CSS                                                          */
+CSS : -
+-CSS stands for Cascading style sheet.
+-It is a property based language.
+-It is used to apply the styles on elements/tags.
+-The latest version of css was developed in 2005.
+-The main objective of css are :
+  * We can set the positioning of an elements.
+  * To apply the styles of elements to describe how an element should look like.
+  * To perform some sort of animations.
+
+Syntax :-
+ h1{                                         h1--> Selector.
+    color:"blue";                            {}-->Block.
+ }                                       color:-->Declaration block.
+
+
+/* Advantages of CSS */
+-It is easy to learn and easy to use.
+-It is supported by all major browsers.
+-It supports global change.
+-It saves lot of development time.
+-It performance is faster and it is more flexibility.
+
+
+
+/* Types of CSS */
+-Inline CSS
+-Internal CSS
+-External CSS
+
+
+-Inline CSS:-
+-If we want to apply unique style on a single element then we need to use inline css.
+- using style attribute we can achieve inline CSS.
+
+
+-Internal CSS:-
+-If we want to apply unique styles on a single webpage then we need use internal CSS.
+-using style tag we can achieve internal CSS.
+
+
+-External CSS:-
+-In -External CSS, we will maintain html code in .html file and css code in .css file.
+-A css file cant execute on browser window directly.
+-we need to attach .css file with .html file by using link tag.
+-A link tag we need to declare inside <head> tag.
+
+
+
+/* CSS background property */
+-CSS background property is used to set the background in a web page.
+-If we set background to a body then it will reflect to entire webpage.
+-It is poossible to set the background to an elements.
+-We have following list of CSS background properties:-
+1.background-color
+2.background-size
+3.background-repeat
+4.background-image
+5.background-position
+6.background-attachment
+7.background-shortend property
+8.background-blend mode
+
+
+
+/* CSS Border property */
+-CSS Border property allows us to specify color,style and width of the element border.
+-we have following list of border properties.They are :-
+1.border-style
+2.border-color
+3.border-width
+4.border-shortend property
+
+
+
+/* CSS Width and height property */
+-CSS width defines the width of the element.
+-CSS height defines the height of the element.
+note:- For inline elements width and height will not work like in span tag.
+
+
+
+/* CSS margin property */
+-CSS margin property provides the space around the element i.e outside the defined border.
+-We have following list of margin properties.they are:-
+1.margin-top
+2.margin-bottom
+3.margin-left
+4.margin-right
+5.margin-shortend property
+
+
+
+/*CSS padding property */
+-CSS padding property provide the spaces around the element i.e inside the border.
+-We have following list of padding properties.They are:-
+1.padding-top
+2.padding-bottom
+3.padding-left
+4.padding-right
+5.padding-shortend property
+
+
+-If padding contains 3 values then i.e 25px 30px 10px :- top, bottom,  left and right.
+-If padding contains 2 values then i.e 25px 30px :- top and bottom, left and right.
+
+
+
+/* Types of selectors in css */
+-We have 5 types of selectors in css:-
+1.element Selector     // h1{}
+2.id Selector          //#
+3.class Selector       //. 
+4.group Selector       //h1,h2,div
+5.universal Selector   //*
+
+
+
+/* CSS multiple columns */
+The css multi-column layout allows easy defination of multiple columns of text-just like in newspapers.
+css multi-column properties:-
+1.column-count
+2.column-gap
+3.column-rule-style
+4.column-rule-width
+5.column-rule-color
+6.column-span
+7.column-rule
+8.column-width
+
+
+
+/* All CSS properties and its values and its meaning */
+
+
+1. Text & Color Properties :--
+
+/* ==========================================
+   1. TEXT & COLOR PROPERTIES
+========================================== */
+
+/* Changes the text color to blue */
+color: blue;
+
+/* Changes the background color to red */
+background-color: red;
+
+/* Controls how transparent an element is */
+opacity: 0.5;
+
+/* Aligns text horizontally in the center */
+text-align: center;
+
+/* Adds an underline to text */
+text-decoration: underline;
+
+/* Changes text into uppercase letters */
+text-transform: uppercase;
+
+/* Adds space before the first line of text */
+text-indent: 20px;
+
+/* Adds a shadow behind the text */
+text-shadow: 2px 2px 5px gray;
+
+/* Controls the space between letters */
+letter-spacing: 2px;
+
+/* Controls the space between words */
+word-spacing: 5px;
+
+/* Controls the space between lines */
+line-height: 1.5;
+
+/* Controls how text handles spaces and line breaks */
+white-space: nowrap;
+
+/* Controls how words break at the edge */
+word-break: break-all;
+
+/* Allows long words to move to the next line */
+overflow-wrap: break-word;
+
+/* Sets the direction of text */
+direction: rtl;
+
+/* Aligns inline elements vertically */
+vertical-align: middle;
+
+/* Shows three dots when text overflows */
+text-overflow: ellipsis;
+
+/* Adds an outline around text */
+-webkit-text-stroke: 1px black;
+
+/* Controls how text is displayed when overflowing */
+text-wrap: balance;
+
+/* Controls text decoration color */
+text-decoration-color: red;
+
+/* Controls the thickness of text decoration */
+text-decoration-thickness: 2px;
+
+/* Controls the space between text decoration and text */
+text-underline-offset: 4px;
+
+/* Controls the style of text decoration */
+text-decoration-style: wavy;
+
+
+
+2. Font Properties :--
+
+
+/* ==========================================
+   2. FONT PROPERTIES
+========================================== */
+
+/* Changes the font family */
+font-family: Arial, sans-serif;
+
+/* Changes the text size */
+font-size: 20px;
+
+/* Makes text bold */
+font-weight: bold;
+
+/* Makes text italic */
+font-style: italic;
+
+/* Displays lowercase letters as small capital letters */
+font-variant: small-caps;
+
+/* Controls the width of font characters */
+font-stretch: expanded;
+
+/* Sets multiple font properties together */
+font: italic bold 20px Arial;
+
+/* Controls spacing between specific letter pairs */
+font-kerning: normal;
+
+/* Controls how font features are displayed */
+font-feature-settings: "liga";
+
+/* Controls font variation settings */
+font-variation-settings: normal;
+
+/* Controls how text is rendered */
+font-optical-sizing: auto;
+
+/* Controls whether text can be synthesized into bold or italic */
+font-synthesis: none;
+
+/* Sets the font size adjustment */
+font-size-adjust: 0.5;
+
+
+3. Background Properties :--
+
+
+/* ==========================================
+   3. BACKGROUND PROPERTIES
+========================================== */
+
+/* Sets multiple background properties together */
+background: lightblue;
+
+/* Sets the background color */
+background-color: yellow;
+
+/* Adds an image as the background */
+background-image: url('image.jpg');
+
+/* Prevents the background image from repeating */
+background-repeat: no-repeat;
+
+/* Positions the background image in the center */
+background-position: center;
+
+/* Makes the background image cover the entire area */
+background-size: cover;
+
+/* Keeps the background fixed while scrolling */
+background-attachment: fixed;
+
+/* Sets the starting area of the background image */
+background-origin: padding-box;
+
+/* Controls how far the background extends */
+background-clip: border-box;
+
+/* Blends background images and colors */
+background-blend-mode: multiply;
+
+/* Sets the horizontal background position */
+background-position-x: left;
+
+/* Sets the vertical background position */
+background-position-y: top;
+
+
+4. Width, Height & Box Model Properties
+
+
+/* ==========================================
+   4. WIDTH, HEIGHT & BOX MODEL
+========================================== */
+
+/* Sets the width of an element */
+width: 200px;
+
+/* Sets the height of an element */
+height: 100px;
+
+/* Sets the minimum width */
+min-width: 100px;
+
+/* Sets the maximum width */
+max-width: 1200px;
+
+/* Sets the minimum height */
+min-height: 100px;
+
+/* Sets the maximum height */
+max-height: 500px;
+
+/* Adds space outside the element */
+margin: 20px;
+
+/* Adds space above the element */
+margin-top: 10px;
+
+/* Adds space below the element */
+margin-bottom: 10px;
+
+/* Adds space on the left side */
+margin-left: 10px;
+
+/* Adds space on the right side */
+margin-right: 10px;
+
+/* Adds space inside the element */
+padding: 20px;
+
+/* Adds space inside the top */
+padding-top: 10px;
+
+/* Adds space inside the bottom */
+padding-bottom: 10px;
+
+/* Adds space inside the left side */
+padding-left: 10px;
+
+/* Adds space inside the right side */
+padding-right: 10px;
+
+/* Controls how element width and height are calculated */
+box-sizing: border-box;
+
+/* Controls content that goes outside the element */
+overflow: hidden;
+
+/* Controls horizontal overflow */
+overflow-x: auto;
+
+/* Controls vertical overflow */
+overflow-y: scroll;
+
+/* Sets the width-to-height ratio */
+aspect-ratio: 16 / 9;
+
+/* Sets the space between elements using a shorthand */
+gap: 20px;
+
+/* Sets horizontal and vertical spacing */
+place-content: center;
+
+
+5. Border & Outline Properties:--
+
+
+/* ==========================================
+   5. BORDER & OUTLINE PROPERTIES
+========================================== */
+
+/* Adds a border around an element */
+border: 2px solid black;
+
+/* Sets the border thickness */
+border-width: 2px;
+
+/* Sets the border style */
+border-style: solid;
+
+/* Sets the border color */
+border-color: red;
+
+/* Adds a border at the top */
+border-top: 2px solid red;
+
+/* Adds a border at the bottom */
+border-bottom: 2px solid blue;
+
+/* Adds a border on the left */
+border-left: 1px solid black;
+
+/* Adds a border on the right */
+border-right: 1px solid black;
+
+/* Rounds all four corners */
+border-radius: 10px;
+
+/* Rounds the top-left corner */
+border-top-left-radius: 10px;
+
+/* Rounds the top-right corner */
+border-top-right-radius: 10px;
+
+/* Rounds the bottom-left corner */
+border-bottom-left-radius: 10px;
+
+/* Rounds the bottom-right corner */
+border-bottom-right-radius: 10px;
+
+/* Adds an outline outside the border */
+outline: 2px solid blue;
+
+/* Sets the outline thickness */
+outline-width: 2px;
+
+/* Sets the outline style */
+outline-style: dashed;
+
+/* Sets the outline color */
+outline-color: blue;
+
+/* Adds space between the outline and border */
+outline-offset: 5px;
+
+/* Combines table borders */
+border-collapse: collapse;
+
+/* Sets space between table cell borders */
+border-spacing: 5px;
+
+/* Controls the image used as a border */
+border-image: none;
+
+/* Controls the width of the border image */
+border-image-width: 1;
+
+/* Controls how the border image is repeated */
+border-image-repeat: stretch;
+
+/* Controls how the border image is sliced */
+border-image-slice: 30;
+
+6. Display & Position Properties:--
+
+
+/* ==========================================
+   6. DISPLAY & POSITION PROPERTIES
+========================================== */
+
+/* Displays an element as a block */
+display: block;
+
+/* Hides an element but keeps its layout space */
+visibility: hidden;
+
+/* Sets how an element is positioned */
+position: relative;
+
+/* Sets the distance from the top */
+top: 10px;
+
+/* Sets the distance from the bottom */
+bottom: 10px;
+
+/* Sets the distance from the left */
+left: 20px;
+
+/* Sets the distance from the right */
+right: 20px;
+
+/* Controls which overlapping element appears in front */
+z-index: 10;
+
+/* Moves an element to the left */
+float: left;
+
+/* Prevents an element from sitting beside floated elements */
+clear: both;
+
+/* Creates a separate stacking context */
+isolation: isolate;
+
+/* Sets the position on all four sides */
+inset: 10px;
+
+/* Sets the top and bottom positions */
+inset-block: 10px;
+
+/* Sets the left and right positions */
+inset-inline: 10px;
+
+/* Sets the stacking order of elements */
+order: 2;
+
+/* Controls how an element is displayed in a list */
+display: inline-block;
+
+/* Removes the element and its layout space */
+display: none;
+
+/* Enables flexible layout */
+display: flex;
+
+/* Enables grid layout */
+display: grid;
+
+
+7. Flexbox Properties:--
+
+
+/* ==========================================
+   7. FLEXBOX PROPERTIES
+========================================== */
+
+/* Enables Flexbox layout */
+display: flex;
+
+/* Sets the direction of flex items */
+flex-direction: row;
+
+/* Allows items to move to the next line */
+flex-wrap: wrap;
+
+/* Sets direction and wrapping together */
+flex-flow: row wrap;
+
+/* Aligns items along the main axis */
+justify-content: center;
+
+/* Aligns items along the cross axis */
+align-items: center;
+
+/* Aligns multiple flex lines */
+align-content: center;
+
+/* Aligns one particular flex item */
+align-self: flex-end;
+
+/* Controls how much a flex item can grow or shrink */
+flex: 1;
+
+/* Controls how much an item can grow */
+flex-grow: 1;
+
+/* Controls how much an item can shrink */
+flex-shrink: 1;
+
+/* Sets the initial size of a flex item */
+flex-basis: 200px;
+
+/* Changes the visual order of flex items */
+order: 2;
+
+/* Adds space between flex items */
+gap: 20px;
+
+/* Adds vertical space between rows */
+row-gap: 10px;
+
+/* Adds horizontal space between columns */
+column-gap: 20px;
+
+
+8. CSS Grid Properties:--
+
+
+/* ==========================================
+   8. CSS GRID PROPERTIES
+========================================== */
+
+/* Enables CSS Grid layout */
+display: grid;
+
+/* Defines the number and size of columns */
+grid-template-columns: repeat(3, 1fr);
+
+/* Defines the height of grid rows */
+grid-template-rows: 100px 200px;
+
+/* Defines named areas in a grid */
+grid-template-areas: "header header";
+
+/* Sets the column position of an item */
+grid-column: 1 / 3;
+
+/* Sets the row position of an item */
+grid-row: 1 / 3;
+
+/* Places an item in a named grid area */
+grid-area: header;
+
+/* Sets the size of automatically created columns */
+grid-auto-columns: 100px;
+
+/* Sets the size of automatically created rows */
+grid-auto-rows: 100px;
+
+/* Controls automatic placement of grid items */
+grid-auto-flow: row;
+
+/* Sets grid rows and columns together */
+grid-template: 100px / 1fr 1fr;
+
+/* Aligns grid items horizontally */
+justify-items: center;
+
+/* Aligns grid items vertically */
+align-items: center;
+
+/* Aligns one grid item horizontally */
+justify-self: end;
+
+/* Aligns one grid item vertically */
+align-self: start;
+
+/* Aligns items horizontally and vertically */
+place-items: center;
+
+/* Aligns the entire grid content */
+place-content: center;
+
+/* Aligns an individual grid item */
+place-self: center;
+
+/* Adds space between grid rows and columns */
+gap: 20px;
+
+/* Defines both grid rows and columns */
+grid: auto-flow / 1fr 1fr;
+
+
+9. Transition & Animation Properties:--
+
+
+/* ==========================================
+   9. TRANSITION & ANIMATION PROPERTIES
+========================================== */
+
+/* Adds smooth changes between CSS states */
+transition: all 0.3s ease;
+
+/* Specifies which properties should transition */
+transition-property: all;
+
+/* Sets how long the transition takes */
+transition-duration: 0.5s;
+
+/* Sets the waiting time before transition starts */
+transition-delay: 1s;
+
+/* Controls the speed pattern of a transition */
+transition-timing-function: ease;
+
+/* Applies an animation to an element */
+animation: fade 2s ease;
+
+/* Specifies the animation name */
+animation-name: fade;
+
+/* Sets how long an animation takes */
+animation-duration: 2s;
+
+/* Delays the animation start */
+animation-delay: 1s;
+
+/* Sets how many times an animation runs */
+animation-iteration-count: infinite;
+
+/* Controls the animation direction */
+animation-direction: alternate;
+
+/* Controls styles before and after animation */
+animation-fill-mode: forwards;
+
+/* Pauses or runs an animation */
+animation-play-state: paused;
+
+/* Controls the animation speed pattern */
+animation-timing-function: ease-in-out;
+
+/* Controls how multiple animations combine */
+animation-composition: add;
+
+
+10. Transform Properties:--
+
+
+/* ==========================================
+   10. TRANSFORM PROPERTIES
+========================================== */
+
+/* Changes the position, size or rotation */
+transform: scale(1.2);
+
+/* Sets the point around which transformations happen */
+transform-origin: center;
+
+/* Keeps child elements in their 3D position */
+transform-style: preserve-3d;
+
+/* Creates a 3D depth effect */
+perspective: 1000px;
+
+/* Sets the viewing position for a 3D effect */
+perspective-origin: center;
+
+/* Hides the back side of a rotated element */
+backface-visibility: hidden;
+
+/* Moves an element horizontally or vertically */
+translate: 20px 10px;
+
+/* Rotates an element */
+rotate: 45deg;
+
+/* Increases or decreases an element's size */
+scale: 1.2;
+
+
+11. Shadow & Visual Effects Properties:--
+
+
+/* ==========================================
+   11. SHADOW & VISUAL EFFECTS
+========================================== */
+
+/* Adds a shadow around an element */
+box-shadow: 0 4px 10px gray;
+
+/* Applies visual effects to an element */
+filter: blur(5px);
+
+/* Applies effects to the area behind an element */
+backdrop-filter: blur(10px);
+
+/* Controls how an element blends with its background */
+mix-blend-mode: multiply;
+
+/* Clips an element into a specific shape */
+clip-path: circle(50%);
+
+/* Uses an image or gradient as a visibility mask */
+mask-image: linear-gradient(black, transparent);
+
+/* Controls how an image fits inside its container */
+object-fit: cover;
+
+/* Sets the position of an image inside its container */
+object-position: center;
+
+/* Controls the shadow color */
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+/* Applies a grayscale effect */
+filter: grayscale(100%);
+
+/* Increases the brightness */
+filter: brightness(150%);
+
+/* Increases the contrast */
+filter: contrast(150%);
+
+/* Adds a vintage effect */
+filter: sepia(100%);
+
+/* Inverts element colors */
+filter: invert(100%);
+
+/* Increases color intensity */
+filter: saturate(200%);
+
+/* Changes colors using a rotation angle */
+filter: hue-rotate(90deg);
+
+
+12. List & Table Properties:--
+
+
+/* ==========================================
+   12. LIST & TABLE PROPERTIES
+========================================== */
+
+/* Sets the list marker style */
+list-style: square;
+
+/* Sets the bullet or numbering style */
+list-style-type: disc;
+
+/* Sets the position of list markers */
+list-style-position: inside;
+
+/* Uses an image as a list marker */
+list-style-image: url('bullet.png');
+
+/* Combines table borders */
+border-collapse: collapse;
+
+/* Sets space between table cells */
+border-spacing: 10px;
+
+/* Sets the position of a table caption */
+caption-side: bottom;
+
+/* Hides empty table cells */
+empty-cells: hide;
+
+/* Controls how table column widths are calculated */
+table-layout: fixed;
+
+
+13. Cursor & User Interaction Properties:--
+
+
+/* ==========================================
+   13. CURSOR & USER INTERACTION
+========================================== */
+
+/* Changes the mouse pointer appearance */
+cursor: pointer;
+
+/* Prevents an element from responding to pointer events */
+pointer-events: none;
+
+/* Prevents users from selecting text */
+user-select: none;
+
+/* Allows users to resize an element */
+resize: both;
+
+/* Changes the color of the text input cursor */
+caret-color: red;
+
+/* Changes the accent color of form controls */
+accent-color: blue;
+
+/* Removes the browser's default control styling */
+appearance: none;
+
+/* Controls touch-screen gestures */
+touch-action: pan-y;
+
+/* Makes scrolling smooth */
+scroll-behavior: smooth;
+
+/* Controls how scrolling snaps to elements */
+scroll-snap-type: y mandatory;
+
+/* Sets the spacing around an element when scrolling to it */
+scroll-margin: 20px;
+
+/* Sets the inner spacing of a scroll container */
+scroll-padding: 20px;
+
+
+14. Responsive Design Properties:--
+
+
+/* ==========================================
+   14. RESPONSIVE DESIGN PROPERTIES
+========================================== */
+
+/* Sets the width relative to the parent */
+width: 100%;
+
+/* Prevents an element from becoming too wide */
+max-width: 1200px;
+
+/* Prevents an element from becoming too narrow */
+min-width: 320px;
+
+/* Sets the height relative to the viewport */
+height: 100vh;
+
+/* Sets the minimum height of an element */
+min-height: 100vh;
+
+/* Sets the maximum height of an element */
+max-height: 500px;
+
+/* Maintains a fixed width-to-height ratio */
+aspect-ratio: 16 / 9;
+
+/* Makes images fit their containers */
+object-fit: cover;
+
+/* Adds scrolling when necessary */
+overflow: auto;
+
+/* Enables container-based responsive queries */
+container-type: inline-size;
+
+/* Gives a container a name for container queries */
+container-name: card;
+
+
+15. CSS Variables & Miscellaneous Properties:--
+
+
+/* ==========================================
+   15. CSS VARIABLES & MISCELLANEOUS
+========================================== */
+
+/* Creates a custom CSS variable */
+--main-color: blue;
+
+/* Resets most CSS properties of an element */
+all: unset;
+
+/* Inserts generated content using pseudo-elements */
+content: "Hello";
+
+/* Creates or resets a CSS counter */
+counter-reset: section;
+
+/* Increases a CSS counter */
+counter-increment: section;
+
+/* Sets quotation marks for generated content */
+quotes: "“" "”";
+
+/* Controls the direction in which text is written */
+writing-mode: vertical-rl;
+
+/* Controls bidirectional text rendering */
+unicode-bidi: bidi-override;
+
+/* Limits how an element affects the rest of the page */
+contain: layout;
+
+/* Allows the browser to skip off-screen rendering */
+content-visibility: auto;
+
+/* Tells the browser which properties may change soon */
+will-change: transform;
+
+/* Controls how backgrounds and borders behave across fragments */
+box-decoration-break: clone;
+
+
+16. CSS Measurement Units:--
+
+
+/* ==========================================
+   16. CSS MEASUREMENT UNITS
+========================================== */
+
+/* Sets a fixed pixel measurement */
+width: 200px;
+
+/* Sets a percentage relative to the parent */
+width: 50%;
+
+/* Sets size relative to the current font size */
+font-size: 2em;
+
+/* Sets size relative to the root font size */
+font-size: 2rem;
+
+/* Sets width relative to viewport width */
+width: 50vw;
+
+/* Sets height relative to viewport height */
+height: 50vh;
+
+/* Sets size relative to the smaller viewport dimension */
+width: 10vmin;
+
+/* Sets size relative to the larger viewport dimension */
+width: 10vmax;
+
+/* Sets width based on the zero character */
+width: 20ch;
+
+/* Uses a fraction of available grid space */
+grid-template-columns: 1fr 2fr;
+
+/* Sets rotation in degrees */
+transform: rotate(45deg);
+
+/* Sets animation duration in seconds */
+animation-duration: 2s;
+
+/* Sets transition duration in milliseconds */
+transition-duration: 500ms;
+
+
+17. CSS Functions:--
+
+
+/* ==========================================
+   17. CSS FUNCTIONS
+========================================== */
+
+/* Performs mathematical calculations */
+width: calc(100% - 20px);
+
+/* Selects the smallest value */
+width: min(100%, 500px);
+
+/* Selects the largest value */
+width: max(50%, 200px);
+
+/* Sets minimum, preferred and maximum values */
+font-size: clamp(16px, 3vw, 40px);
+
+/* Uses a CSS variable */
+color: var(--main-color);
+
+/* Loads an external resource */
+background-image: url('image.png');
+
+/* Creates a linear color gradient */
+background: linear-gradient(red, blue);
+
+/* Creates a circular or elliptical gradient */
+background: radial-gradient(red, blue);
+
+/* Creates a gradient around a center point */
+background: conic-gradient(red, blue);
+
+/* Repeats grid tracks */
+grid-template-columns: repeat(3, 1fr);
+
+/* Sets minimum and maximum grid track sizes */
+grid-template-columns: minmax(200px, 1fr);
+
+/* Fits content within a specified limit */
+width: fit-content(300px);
+
+/* Creates a custom animation speed curve */
+transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+
+
+18. CSS Pseudo-Classes:--
+
+
+/* ==========================================
+   18. CSS PSEUDO-CLASSES
+========================================== */
+
+/* Applies styles when the mouse moves over an element */
+button:hover {
+    background-color: blue;
+}
+
+/* Applies styles when an element is clicked or activated */
+button:active {
+    background-color: red;
+}
+
+/* Applies styles when an input gets focus */
+input:focus {
+    border-color: blue;
+}
+
+/* Applies styles to an enabled input */
+input:enabled {
+    background-color: white;
+}
+
+/* Applies styles to a disabled input */
+input:disabled {
+    opacity: 0.5;
+}
+
+/* Applies styles to a checked checkbox */
+input:checked {
+    accent-color: green;
+}
+
+/* Selects the first child element */
+li:first-child {
+    color: red;
+}
+
+/* Selects the last child element */
+li:last-child {
+    color: blue;
+}
+
+/* Selects the second child element */
+li:nth-child(2) {
+    color: green;
+}
+
+/* Selects elements that have no children */
+div:empty {
+    display: none;
+}
+
+/* Selects elements that are not hovered */
+button:not(:hover) {
+    opacity: 0.8;
+}
+
+/* Selects a valid input */
+input:valid {
+    border-color: green;
+}
+
+/* Selects an invalid input */
+input:invalid {
+    border-color: red;
+}
+
+/* Selects a required input */
+input:required {
+    border-width: 2px;
+}
+
+/* Selects an optional input */
+input:optional {
+    background-color: white;
+}
+
+/* Selects an element targeted by a URL hash */
+section:target {
+    background-color: lightyellow;
+}
+
+
+19. CSS Pseudo-Elements:--
+
+
+/* ==========================================
+   19. CSS PSEUDO-ELEMENTS
+========================================== */
+
+/* Adds content before an element */
+h1::before {
+    content: "★ ";
+}
+
+/* Adds content after an element */
+h1::after {
+    content: " ✓";
+}
+
+/* Styles the first letter of text */
+p::first-letter {
+    font-size: 30px;
+}
+
+/* Styles the first line of text */
+p::first-line {
+    color: blue;
+}
+
+/* Styles text selected by the user */
+p::selection {
+    background-color: yellow;
+    color: black;
+}
+
+/* Styles the placeholder text of an input */
+input::placeholder {
+    color: gray;
+}
+
+/* Styles the marker of a list item */
+li::marker {
+    color: red;
+}
+
+/* Styles the file selection button */
+input::file-selector-button {
+    background-color: blue;
+    color: white;
+}

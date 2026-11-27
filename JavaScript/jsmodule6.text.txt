@@ -1,0 +1,466 @@
+1. What are Operators in JavaScript?
+An operator is a special symbol used to perform operations on 
+
+values or variables.
+
+For example:
+let a = 10;
+let b = 20;
+
+let result = a * b;
+
+console.log(result);
+
+Output: 30
+
+
+2. Types of JavaScript Operators:
+======================================
+JavaScript operators are divided into these categories:
+1. Arithmetic Operators
+2. Assignment Operators
+3. Comparison Operators
+4. Logical Operators
+5. Increment and Decrement Operators
+6. String Operators
+7. Ternary Operator
+8. Type Operators
+9. Bitwise Operators
+10. Nullish Coalescing Operator
+
+
+Arithmetic Operators
+Arithmetic operators are used to perform mathematical calculations.
+Operator	            Name	    Example	Result
++	Addition	        10 + 5	        15
+-	Subtraction	        10 - 5	         5
+*	Multiplication	    10 * 5	        50
+/	Division	        10 / 5	         2
+%	Modulus	            10 % 3	         1
+**	Exponentiation	    2 ** 3	         8
+
+example:   
+let a = 10;
+let b = 20;
+
+let result = a / b;
+
+console.log(result);
+
+=======================================
+Assignment Operators
+===========================
+Assignment operators assign values to variables or update their existing values.
+
+Operator	Example	Equivalent
+=	        x = 10	Assign 10
++=	        x += 5	x = x + 5
+-=	        x -= 5	x = x - 5
+*=	        x *= 5	x = x * 5
+/=	        x /= 5	x = x / 5
+%=	        x %= 3	x = x % 3
+**=	        x **= 2	x = x ** 2
+
+example1: simple Assignment
+
+let x = 100;
+
+console.log(x);
+
+Example 2: Addition assignment
+let x = 10;
+
+x += 5;
+
+console.log(x);
+
+Example 3: Subtraction assignment
+
+let x = 20;
+
+x -= 5;
+
+console.log(x);
+
+
+Example 4: Multiplication assignment
+
+let x = 10;
+
+x *= 3;
+
+console.log(x);
+
+===============================
+Comparison Operators
+===============================
+Comparison operators compare two values and return a Boolean result (true or false).
+Operator	    Meaning	                Example	        Result
+==	            Equal value	            10 == 10	    true
+===	            Equal value and type	10 === "10"	    false
+!=	            Not equal value	        10 != 20	    true
+!==	            Not equal value or type	10 !== "10"	    true
+>	            Greater than	        20 > 10	        true
+<	            Less than	            10 < 20	        true
+>=	            Greater than or equal	20 >= 20	    true
+<=	            Less than or equal	    10 <= 20	    true
+
+5.1 Equal Operator (==)
+Checks whether two values are equal after JavaScript's type conversion when necessary.
+
+let a = 10;
+let b = "10";
+
+console.log(a == b);
+
+output: true
+
+
+5.2 Strict Equal Operator (===)
+Checks both value and data type.
+
+let a = 10;
+let b = "10";
+
+console.log(a === b);
+
+output: false
+
+Why?
+- a is Number.
+- b is String.
+- Values may look similar, but their data types are different.
+
+
+5.3 Not Equal (!=):
+
+let a = 10;
+let b = 20;
+
+console.log(a != b);
+
+5.4 Strict Not Equal (!==)
+
+let a = 10;
+let b = "10";
+
+console.log(a !== b);
+
+5.5 Greater Than and Less Than
+
+let a = 50;
+let b = 30;
+
+console.log(a > b);
+console.log(a < b);
+console.log(a >= b);
+console.log(a <= b);
+
+output:
+
+true
+false
+true
+false
+
+Practical Example: Student Pass or Fail:
+
+let marks = 65;
+
+console.log(marks >= 35);
+
+==========================================
+Logical Operators
+=============================
+Logical operators are used to combine multiple conditions.
+
+There are three main logical operators:
+1. AND (&&)
+2. OR (||)
+3. NOT (!)
+
+
+AND Operator (&&)
+Returns true only when both conditions are true.
+=================================================
+Condition A	        Condition B	        A && B
+=================================================
+true	            true	            true
+true	            false	            false
+false	            true	            false
+false	            false	            false
+
+example:
+   
+let age = 25;
+let hasLicense = true;
+
+console.log(age >= 18 && hasLicense == true);
+
+output:
+true
+
+Explanation:
+- Age is greater than or equal to 18 → true.
+- Has license → true.
+- Both are true → final result true.
+
+========================
+OR Operator (||)
+==========================
+Returns true if at least one condition is true.
+
+Condition A	    Condition B	    A || B
+true	        true	        true
+true	        false	        true
+false	        true	        true
+false	        false	        false
+
+example:
+=============
+let age = 16;
+let hasPermission = true;
+
+console.log(age >= 18 || hasPermission);
+
+output: true
+======================
+NOT Operator (!)
+=====================
+
+Reverses a Boolean value.
+
+Condition	    !Condition
+true	        false
+false	        true
+
+Example:
+
+let isLoggedIn = false;
+
+console.log(!isLoggedIn);
+
+output: true
+
+
+Real-World Example: Login System
+-----------------------------------------
+let username = "admin";
+let password = "12345";
+
+let isLogin =
+    username === "admin" &&
+    password === "12345";
+
+console.log(isLogin);
+
+output : true
+
+=====================================
+Increment and Decrement Operators
+=========================================
+These operators increase or decrease a variable's value by one.
+
+Increment (++)
+---------------------
+Increases the value by 1.
+
+let x = 10;
+
+x++;
+
+console.log(x);
+
+output: 11
+
+---------------------
+Decrement (--)
+-------------------------
+Decreases the value by 1.
+
+let x = 10;
+
+x--;
+
+console.log(x);
+
+Pre-Increment (++x)
+-------------------------
+First increases the value, then returns it.
+
+let x = 10;
+
+console.log(++x);
+
+
+Post-Increment (x++)
+---------------------------
+First returns the current value, then increases it.
+
+let x = 10;
+
+console.log(x++);
+console.log(x);
+
+output : 10, 11
+
+======================================
+
+String Operators
+========================================
+JavaScript uses the + operator to join strings. This is called concatenation.
+
+Example:
+
+let firstName = "Rahul";
+let lastName = "Sharma";
+
+let fullName = firstName + " " + lastName;
+
+console.log(fullName);
+
+output: Rahul Sharma
+
+
+String and Number Combination
+--------------------------------
+let a = "10";
+let b = 20;
+
+console.log(a + b);
+
+output: 1020
+
+==============================
+Ternary Operator (?)
+===========================
+The ternary operator is a shortcut for writing simple if-else conditions.
+
+Syntax:
+
+condition ? expression1 : expression2;
+
+If the condition is true → expression1 executes.
+
+
+
+If the condition is false → expression2 executes.
+
+example:
+
+let age = 20;
+
+let result = age >= 18 ? "Eligible" : "Not Eligible";
+
+console.log(result);
+
+
+Multiple Conditions Using Ternary:
+======================================
+
+let marks = 85;
+
+let grade =
+    marks >= 90 ? "A+" :
+    marks >= 75 ? "A" :
+    marks >= 60 ? "B" :
+    marks >= 35 ? "C" : "Fail";
+
+console.log(grade);
+
+Type Operators
+JavaScript provides operators that help us identify or check types.
+
+A. typeof
+Returns the type of a value.
+
+let name = "Rahul";
+let age = 25;
+
+console.log(typeof name);
+console.log(typeof age);
+
+
+output:
+string
+number
+
+B. instanceof
+------------------
+Checks whether an object belongs to a particular constructor or class's prototype chain.
+
+let fruits = ["Apple", "Mango", "Banana"];
+
+console.log(fruits instanceof Array);
+console.log(fruits instanceof Object);
+
+output:
+
+true
+true
+
+=====================================
+Nullish Coalescing Operator (??)
+=====================================
+The nullish coalescing operator provides a default value when the left side is either null or undefined.
+
+Example:
+
+let username = null;
+
+let result = username ?? "Guest";
+
+console.log(result);
+
+|| uses the right side when the left side is falsy.
+
+
+
+?? uses the right side only when the left side is null or undefined.
+
+=============================================================================
+Bitwise Operators
+==================================================
+Bitwise operators work on the binary representation of numbers (32-bit integer operations for standard Number operands).
+
+| Operator | Name |
+|---|---|
+| & | AND |
+| | | OR |
+| ^ | XOR |
+| ~ | NOT |
+| << | Left Shift |
+| >> | Right Shift |
+| >>> | Unsigned Right Shift |
+
+example:
+
+let a = 5;
+let b = 3;
+
+console.log(a & b);
+console.log(a | b);
+console.log(a ^ b);
+
+output:
+
+1
+7
+6
+
+binary Explanation:
+======================
+5 = 101
+3 = 011
+
+AND:
+101
+011
+---
+001 = 1
+
+OR:
+101
+011
+---
+111 = 7

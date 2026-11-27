@@ -1,0 +1,185 @@
+1. What are Variables in JavaScript?
+===========================================
+A variable is a container used to store data values in a JavaScript program.
+
+For example, if we want to store a student's name, age, and marks, we use variables.
+
+
+let studentName = "Rahul";
+let age = 22;
+let marks = 85;
+
+console.log(studentName);
+console.log(age);
+console.log(marks);
+
+
+OUTPUT:
+
+Rahul
+22
+85
+
+
+2. Why do we use Variables?
+Variables are used to:
+1. Store information.
+2. Reuse data multiple times.
+3. Perform mathematical operations.
+4. Update values during program execution.
+5. Manage dynamic data in applications.
+
+
+3. Types of Variable Declarations
+JavaScript provides three keywords to declare variables:
+
+
+1. var keyword
+var is a keyword in JavaScript
+sed to declare variables and it is 
+Function-scoped and hoisted, 
+allowing redeclaration but 
+can lead to unexpected bugs.
+
+
+var a = "Hello Geeks";
+var b = 10;
+console.log(a);
+console.log(b);
+
+
+var name = "Rahul";
+var name = "Amit";
+
+
+console.log(name);
+
+
+2. let keyword
+---------------------
+let is a keyword in JavaScript used to declare variables and it is 
+Block-scoped and not hoisted to the top, suitable for mutable variables
+
+
+let a = 12
+let b = "gfg";
+console.log(a);
+console.log(b);
+
+
+3. const keyword
+const is a keyword in JavaScript used to declare variables and it is Block-scoped, 
+immutable bindings that can't be reassigned, though objects can still be mutated.
+
+const a = 5
+let b = "gfg";
+console.log(a);
+console.log(b);
+
+
+Difference Between var, let and const
+Feature	                var	        let	    const
+Redeclaration	        Yes	        No	    No
+Reassignment	        Yes	        Yes	    No
+Scope	                Function	Block	Block
+Hoisting	            Yes	        Yes	    Yes
+Must initialize?	    No	        No	    Yes
+
+
+
+Rules for Naming Variables
+=================================
+When naming variables in JavaScript, follow these rules
+
+Variable names must begin with a letter, underscore (_), or  dollar sign ($).
+Subsequent characters can be letters, numbers, underscores, or dollar signs.
+Variable names are case-sensitive (e.g., age and Age are different variables).
+Reserved keywords (like function, class, return, etc.) cannot be used as variable names.
+
+
+
+Correct variable names:
+===============================
+let studentName = "Rahul";
+let student_age = 22;
+let totalMarks = 450;
+let _salary = 30000;
+let $price = 500;
+
+
+Naming convention: Use camelCase in JavaScript.
+======================================================
+let firstName = "Rahul";
+let employeeSalary = 25000;
+let totalStudentCount = 50;
+
+==================================================
+Scope of Variables
+======================================
+Scope defines where a variable can be accessed.
+
+A. Global Scope
+---------------------
+
+let name = "Rahul";
+
+function display() {
+    console.log(name);
+}
+
+display();
+
+
+B. Function Scope
+----------------------
+function display() {
+    var age = 25;
+    console.log(age);
+}
+
+display();
+
+
+C. Block Scope
+---------------------
+if (true) {
+    let city = "Hyderabad";
+    console.log(city);
+}
+
+
+example:
+Program 1: Student Information
+
+let name = "Nikhita";
+let age = 25;
+let course = "JavaScript";
+let marks = 85;
+
+console.log("Student Name:", name);
+console.log("Age:", age);
+console.log("Course:", course);
+console.log("Marks:", marks);
+
+
+Program 2: Addition of Two Numbers
+
+let a = 10;
+let b = 20;
+
+let sum = a + b;
+
+console.log("Addition:", sum);
+
+Program 3: Swap Two Variables
+
+let a = 10;
+let b = 20;
+
+let temp = a;
+
+a = b;
+b = temp;
+
+console.log("A:", a);
+console.log("B:", b);

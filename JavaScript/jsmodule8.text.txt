@@ -1,0 +1,90 @@
+Type Conversion and Type Coercion
+=============================================
+Topics covered:
+1. What is Type Conversion?
+2. Implicit Type Conversion
+3. Explicit Type Conversion
+4. Number()
+5. String()
+6. Boolean()
+7. parseInt()
+8. parseFloat()
+9. Type Coercion
+10. Truthy and Falsy Values
+11. Practical Programs
+12. Assignments and Interview Questions
+
+
+
+1. What is Type Conversion?
+Type conversion means converting one data type into another data type.
+
+For example:
+- String → Number
+- Number → String
+- Number → Boolean
+- String → Boolean
+Example:
+
+let a = "100";
+
+console.log(typeof a);
+
+output: string
+
+
+Now convert it into a Number:
+
+let a = "100";
+
+let b = Number(a);
+
+console.log(b);
+console.log(typeof b);
+
+output: 
+100
+number
+
+
+There are two main types of conversion.
+Type	    Meaning
+Explicit    Conversion	Programmer converts the data type manually
+Implicit    Conversion	JavaScript automatically converts the data type
+
+
+2. Explicit Type Conversion
+Explicit conversion means the programmer manually converts a value from one data type to another.
+A. Number() – Convert into Number
+Syntax:Number(value);
+
+example: 
+
+let a = "50";
+
+let result = Number(a);
+
+console.log(result);
+console.log(typeof result);
+
+output: 
+50
+number
+
+console.log(Number("100"));
+console.log(Number("10.5"));
+console.log(Number(true));
+console.log(Number(false));
+console.log(Number("Hello"));
+console.log(Number(""));
+
+
+output:
+
+100
+10.5
+1
+0
+NaN
+0
+

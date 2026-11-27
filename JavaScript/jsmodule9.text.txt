@@ -1,0 +1,474 @@
+JavaScript Module 9 – Conditional Statements
+
+1. What are Conditional Statements?
+Conditional statements are used to execute different blocks of code depending on whether a condition is true or false.
+
+Real-life examples:
+- If student marks are 35 or above → Pass.
+- If age is 18 or above → Eligible for voting.
+- If username and password are correct → Login successful.
+- If shopping amount is above ₹5,000 → Discount available.
+
+
+Types of Conditional Statements
+1. if
+2. if else
+3. else if
+4. Nested if
+5. switch
+6. Ternary Operator
+
+
+2. IF Statement
+Definition: The if statement executes a block of code only when the given condition is true.
+
+Syntax:
+
+if (condition) {
+    // Code executes when condition is true
+}
+
+Practical 1: Check Student Pass or Fail using HTML Form
+Complete HTML + JavaScript Code:
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>If Statement</title>
+</head>
+<body>
+
+    <h2>Student Result</h2>
+
+    <form>
+        <label>Enter Student Name:</label>
+        <input type="text" id="studentName">
+        <br><br>
+
+        <label>Enter Marks:</label>
+        <input type="number" id="marks">
+        <br><br>
+
+        <button type="button" onclick="checkResult()">
+            Check Result
+        </button>
+    </form>
+
+    <script>
+        function checkResult() {
+
+            let name = document.getElementById("studentName").value;
+            let marks = Number(document.getElementById("marks").value);
+
+            if (marks >= 35) {
+
+                document.write("<h2>Student Name: " + name + "</h2>");
+                document.write("<h2>Result: Pass</h2>");
+
+            }
+
+        }
+    </script>
+
+</body>
+</html>
+
+input:
+Student Name: Rahul
+Marks: 75
+
+output:
+Student Name: Rahul
+Result: Pass
+
+
+3. IF-ELSE Statement
+Definition: The if-else statement executes one block when the condition is true and another block when the condition is false.
+
+Syntax:
+if (condition) {
+    // True block
+} else {
+    // False block
+}
+
+Practical 2: Student Pass or Fail
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>If Else Statement</title>
+</head>
+<body>
+
+    <h2>Student Result System</h2>
+
+    <form>
+        Student Name:
+        <input type="text" id="name">
+        <br><br>
+
+        Enter Marks:
+        <input type="number" id="marks">
+        <br><br>
+
+        <button type="button" onclick="checkMarks()">
+            Submit
+        </button>
+    </form>
+
+    <script>
+        function checkMarks() {
+
+            let name = document.getElementById("name").value;
+            let marks = Number(document.getElementById("marks").value);
+
+            if (marks >= 35) {
+
+                document.write("<h2>Welcome " + name + "</h2>");
+                document.write("<h2>Result: PASS</h2>");
+
+            } else {
+
+                document.write("<h2>Welcome " + name + "</h2>");
+                document.write("<h2>Result: FAIL</h2>");
+
+            }
+
+        }
+    </script>
+
+</body>
+</html>
+
+
+4. ELSE-IF Ladder
+Definition: The else-if ladder is used when we have multiple conditions to check.
+
+Syntax:
+
+if (condition1) {
+
+    // Statement 1
+
+} else if (condition2) {
+
+    // Statement 2
+
+} else if (condition3) {
+
+    // Statement 3
+
+} else {
+
+    // Default statement
+
+}
+
+Practical 3: Student Grade Calculator
+Grade Criteria:
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade Calculator</title>
+</head>
+<body>
+
+    <h2>Student Grade Calculator</h2>
+
+    <form>
+        Student Name:
+        <input type="text" id="name">
+        <br><br>
+
+        Enter Marks:
+        <input type="number" id="marks">
+        <br><br>
+
+        <button type="button" onclick="calculateGrade()">
+            Calculate Grade
+        </button>
+    </form>
+
+    <script>
+
+        function calculateGrade() {
+
+            let name = document.getElementById("name").value;
+            let marks = Number(document.getElementById("marks").value);
+
+            if (marks < 0 || marks > 100 || document.getElementById("marks").value === "") {
+                document.write("<h2>Invalid Marks</h2>");
+            }
+
+            else if (marks >= 90) {
+
+                document.write("<h2>Name: " + name + "</h2>");
+                document.write("<h2>Grade: A+</h2>");
+
+            }
+
+            else if (marks >= 80) {
+
+                document.write("<h2>Name: " + name + "</h2>");
+                document.write("<h2>Grade: A</h2>");
+
+            }
+
+            else if (marks >= 70) {
+
+                document.write("<h2>Name: " + name + "</h2>");
+                document.write("<h2>Grade: B</h2>");
+
+            }
+
+            else if (marks >= 60) {
+
+                document.write("<h2>Name: " + name + "</h2>");
+                document.write("<h2>Grade: C</h2>");
+
+            }
+
+            else if (marks >= 35) {
+
+                document.write("<h2>Name: " + name + "</h2>");
+                document.write("<h2>Grade: D</h2>");
+
+            }
+
+            else {
+
+                document.write("<h2>Name: " + name + "</h2>");
+                document.write("<h2>Result: FAIL</h2>");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+5. Nested IF Statement
+Definition: An if statement inside another if statement is called a nested if statement.
+
+Syntax:
+
+if (condition1) {
+
+    if (condition2) {
+
+        // Code
+
+    }
+
+}
+
+Practical 4: Login Validation
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Validation</title>
+</head>
+<body>
+
+    <h2>Student Login Form</h2>
+
+    <form>
+
+        Username:
+        <input type="text" id="username">
+        <br><br>
+
+        Password:
+        <input type="password" id="password">
+        <br><br>
+
+        <button type="button" onclick="login()">
+            Login
+        </button>
+
+    </form>
+
+    <script>
+
+        function login() {
+
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            if (username === "admin") {
+
+                if (password === "12345") {
+
+                    document.write("<h2>Login Successful</h2>");
+
+                } else {
+
+                    document.write("<h2>Incorrect Password</h2>");
+
+                }
+
+            } else {
+
+                document.write("<h2>Incorrect Username</h2>");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+6. SWITCH Statement
+Definition: The switch statement is used to execute different code blocks based on the value of an expression.
+
+Syntax:
+
+switch (expression) {
+
+    case value1:
+        // Code
+        break;
+
+    case value2:
+        // Code
+        break;
+
+    default:
+        // Default code
+
+}
+
+Practical 5: Select Course Using Dropdown
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Switch Statement</title>
+</head>
+<body>
+
+    <h2>Fortune IT Course Selection</h2>
+
+    <form>
+
+        Select Course:
+
+        <select id="course">
+
+            <option value="">Select Course</option>
+            <option value="python">Python</option>
+            <option value="java">Java</option>
+            <option value="react">React JS</option>
+            <option value="datascience">Data Science</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="button" onclick="showCourse()">
+            Submit
+        </button>
+
+    </form>
+
+    <script>
+
+        function showCourse() {
+
+            let course = document.getElementById("course").value;
+
+            switch (course) {
+
+                case "python":
+                    document.write("<h2>You Selected Python</h2>");
+                    break;
+
+                case "java":
+                    document.write("<h2>You Selected Java</h2>");
+                    break;
+
+                case "react":
+                    document.write("<h2>You Selected React JS</h2>");
+                    break;
+
+                case "datascience":
+                    document.write("<h2>You Selected Data Science</h2>");
+                    break;
+
+                default:
+                    document.write("<h2>Please Select a Valid Course</h2>");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+7. Ternary Operator
+Definition: The ternary operator is a short way to write an if-else condition.
+
+Syntax:
+
+condition ? trueStatement : falseStatement;
+
+Practical 6: Age Eligibility Form
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ternary Operator</title>
+</head>
+<body>
+
+    <h2>Age Eligibility Checker</h2>
+
+    <form>
+
+        Enter Age:
+        <input type="number" id="age">
+
+        <br><br>
+
+        <button type="button" onclick="checkAge()">
+            Check Eligibility
+        </button>
+
+    </form>
+
+    <script>
+
+        function checkAge() {
+
+            let age = Number(document.getElementById("age").value);
+
+            let result = age >= 18
+                ? "Eligible for Voting"
+                : "Not Eligible for Voting";
+
+            document.write("<h2>" + result + "</h2>");
+
+        }
+
+    </script>
+
+</body>
+</html>

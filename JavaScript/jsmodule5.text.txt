@@ -1,0 +1,412 @@
+JavaScript Data Types
+==========================
+
+1. What are Data Types in JavaScript?
+A Data Type defines what kind of value a variable can store.
+
+For example:
+
+let studentName = "Rahul";
+let age = 25;
+let marks = 85.5;
+let isPassed = true;
+
+
+2. Types of Data Types in JavaScript
+JavaScript has two main categories of data types.
+
+
+===========================================================
+                JavaScript Data Types
+===========================================================
+        Primitive               Non-Primitive
+
+    1. String                   1. objects
+    2. Numbers                  2. Array
+    3. Boolean                  3. Funcation                   
+    4. Undefined 
+    5. Null
+    6. Biglnt
+    7. Symbol               
+
+
+
+3. Primitive Data Types
+=============================
+Primitive data types store single values. 
+JavaScript has seven primitive types.
+
+
+1. String
+=================
+A String is used to store text or characters.
+
+string values : dobule quote ("",'',''' ''')
+
+let firstName = "Rahul";
+let city = 'Hyderabad';
+let message = `Welcome to JavaScript`;
+
+console.log(firstName);
+console.log(city);
+console.log(message);
+
+
+OUTPUT:
+
+Rahul
+Hyderabad
+Welcome to JavaScript
+
+
+let a = "Hello";
+let b = 'Hello';
+let c = `Hello`;
+
+Practical example – Student Details
+
+let studentName = "Nikhita";
+let course = "Python Full Stack";
+
+console.log("Student:", studentName);
+console.log("Course:", course);
+
+
+indexing :  start : 0 end : n-1
+
+var js = "hello"  5 values
+
+1.postive indexing : 0 start : end n-1  [0] -
+
+2. Negative indexing: start : -1 end: n-1
+
+element ACCESS : JS[-5] : H :JS[1]:E , JS[2]:L , JS[3]:L,JS[4]:0
+
+
+
+2. Number
+============================
+The Number data type stores integer and decimal values.
+
+let age = 25;
+let salary = 30000;
+let price = 99.50;
+let temperature = -10;
+
+console.log(age);
+console.log(salary);
+console.log(price);
+console.log(temperature);
+
+OUTPUT: 
+25
+30000.5
+-10
+
+JavaScript also supports special numeric values
+
+console.log(10 / 0);
+console.log("Hello" / 2);
+console.log(typeof NaN);
+
+output:
+
+Infinity
+NaN
+number
+
+Important:
+- Infinity represents an infinite numeric result.
+- NaN means Not a Number, although its type is number.
+
+
+===========================
+3.3 Boolean
+===========================
+Boolean stores only two values:
+- true
+- false
+It is mainly used in conditions and decision-making.
+
+Example:
+
+let isStudent = true;
+let isPassed = false;
+
+console.log(isStudent);
+console.log(isPassed);
+
+let age = 22;
+
+let canVote = age >= 18;
+
+console.log(canVote);
+
+3.4 Undefined
+=========================
+Undefined means a variable has been declared but has not been assigned a value.
+
+Example:
+
+let studentName;
+
+console.log(studentName);
+console.log(typeof studentName);
+
+output:
+undefined
+undefined
+
+example2:
+
+let salary;
+
+salary = 30000;
+
+console.log(salary); 
+
+
+output: 30000
+
+
+3.5 Null
+Null represents an intentional absence of a value.
+
+Example:
+let studentAddress = null;
+
+console.log(studentAddress);
+console.log(typeof studentAddress);
+
+let studentAddress = null;
+
+console.log(studentAddress);
+console.log(typeof studentAddress);
+
+output:
+null
+object
+
+
+3.6 BigInt
+============================================
+BigInt is used to store very large integer values that cannot be safely represented by the normal Number type.
+
+Example:
+
+let bigNumber = 123456789012345678901234567890n;
+
+console.log(bigNumber);
+console.log(typeof bigNumber);
+
+output:
+123456789012345678901234567890n
+bigint
+
+====================================
+3.7 Symbol
+=============================
+Symbol creates a unique identifier.
+
+Even if two symbols have the same description, 
+they are different.
+
+Example:
+
+let id1 = Symbol("student");
+let id2 = Symbol("student");
+
+console.log(id1 === id2);
+console.log(typeof id1);
+
+output:
+
+false
+symbol
+
+=====================================
+4. Non-Primitive Data Types
+=======================================
+Non-primitive data types are used to store collections of values or more complex structures.
+
+Let's understand three important types.
+
+4.1 Object
+============
+An Object stores data in key-value pairs.
+
+
+syntax:
+let objectName = {
+    key1: value1,
+    key2: value2
+};
+
+
+Real-world example: An employee has a name, age, salary, and department.
+
+let employee = {
+    name: "Rahul",
+    age: 25,
+    salary: 35000,
+    department: "IT"
+};
+
+console.log(employee);
+console.log(employee.name);
+console.log(employee.age);
+
+output:
+
+{name: 'Rahul', age: 25, salary: 35000, department: 'IT'}
+Rahul
+25
+
+
+How to access object properties:
+-------------------------------------------
+Method 1: Dot notation
+
+console.log(employee.name);
+
+Method 2: Bracket notation
+
+console.log(employee["salary"]);
+
+How to update object values:
+-----------------------------------
+
+employee.salary = 40000;
+
+console.log(employee.salary);
+
+output: 40000
+
+How to add a new property:
+-------------------------------
+employee.city = "Hyderabad";
+
+console.log(employee.city);
+
+=======================================================
+4.2 Array
+An Array stores multiple values in a single variable.
+
+For example, suppose a student studies five subjects. Instead of creating five different variables, we can use one array.
+
+syntax:
+
+let arrayName = [value1, value2, value3];
+
+example:
+let subjects = [ 
+    "Python", -->  0 -->5
+    "Java", --->1 ---->4
+    "JavaScript", --->2  -->-1
+    "HTML", -->3   --->-2
+    "CSS" --->4  --->-1
+];
+
+indexing: 
+
+indexing Rule : 
+1.start 0 : end n-1 (start:0 : Postive indexing)
+2.start -1 : end n-1 (start:-1 : Negative indexing)
+
+console.log(subjects);
+console.log(subjects[0]);
+console.log(subjects[1]);
+console.log(subjects[2]);
+
+output: 
+['Python', 'Java', 'JavaScript', 'HTML', 'CSS']
+Python
+Java
+JavaScript
+
+====================================
+4.3 Function
+A Function is a reusable block of code that performs a particular task.
+
+Example:
+function greet() {
+    console.log("Welcome to JavaScript");
+}
+
+greet();
+
+output:
+
+Welcome to JavaScript
+
+example:
+function add() {
+    let a = 10;
+    let b = 20;
+
+    console.log(a + b);
+}
+
+add(); 30
+
+Important: In JavaScript, functions are first-class values. They can be stored in variables, passed as arguments, 
+and returned from other functions.
+
+function display() {
+    return "Hello JavaScript";
+}
+
+let result = display;
+
+console.log(result());
+console.log(typeof result);
+
+output:
+ 
+function
+
+
+Difference Between Primitive and Non-Primitive Data Types
+==============================================================
+Primitive	                        Non-Primitive
+===============================================================
+Stores individual values	        Stores complex data or collections
+Seven primitive types	            Objects, arrays, functions, etc.
+Immutable values	                Objects can be modified
+Compared by value	                Compared by reference
+Examples: String, Number, Boolean	Examples: Object, Array, Function
+ 
+==================================================================
+
+6. Understanding typeof Operator
+==========================================
+The typeof operator is used to identify the data type of a value.
+
+syntax:
+
+typeof variableName;
+
+example:
+let name = "Rahul";
+let age = 25;
+let salary = 30000.50;
+let isPassed = true;
+let address;
+let data = null;
+
+console.log(typeof name);
+console.log(typeof age);
+console.log(typeof salary);
+console.log(typeof isPassed);
+console.log(typeof address);
+console.log(typeof data);
+
+
+output:
+============
+string
+number
+number
+boolean
+undefined
+object

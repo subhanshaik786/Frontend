@@ -1,0 +1,28 @@
+h3{
+    text-align: center;
+    color: aqua;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    margin: 20px 30px 20px;
+    padding: 20px 25px;
+}
+.header{
+    text-align: center;
+    font-size: medium;
+    background-color: chocolate;
+}
+.header h2{
+    color: color(srgb red green blue);
+    float: left;
+}
+.header nav a{
+    text-decoration: none;
+    text-align: center;
+    size: 30px;
+    margin: 20px;
+    padding: 20px;
+}
+.header h2 nav a:hover{
+    box-shadow: 2px 2px 3px blue;
+}

@@ -1,0 +1,686 @@
+JavaScript Module 10 – Loops
+
+
+1. What are Loops in JavaScript?
+A loop is used to execute a block of code repeatedly until a given condition becomes false.
+
+Real-life example:
+
+Suppose a teacher wants to print:
+
+
+Welcome Student
+Welcome Student
+Welcome Student
+Welcome Student
+Welcome Student
+
+
+2. Types of Loops in JavaScript
+There are five commonly taught loop forms:
+
+| No. | Loop | Purpose |
+|--------|--------|--------|
+| 1 | `for` | Repeat code a known number of times |
+| 2 | `while` | Repeat while a condition is true |
+| 3 | `do-while` | Execute at least once, then check condition |
+| 4 | `for...in` | Iterate over object property keys |
+| 5 | `for...of` | Iterate over iterable values |
+
+3. FOR Loop
+Definition: The for loop is used when we know how many times we want to execute a block of code.
+Syntax
+
+for (initialization; condition; increment/decrement) {
+
+    // Statements
+
+}
+
+Understand the three parts
+
+for (let i = 1; i <= 5; i++) {
+    document.write(i);
+}
+
+| Part | Meaning |
+|--------|--------|
+| `let i = 1` | Initialization – starting value |
+| `i <= 5` | Condition – checks whether loop should continue |
+| `i++` | Increment – increases value by 1 |
+| `document.write(i)` | Statement to execute |
+
+
+Practical 1: Print 1 to 10 using HTML Form
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Loop</title>
+</head>
+<body>
+
+    <h2>For Loop Example</h2>
+
+    <form>
+        <label>Enter Starting Number:</label>
+        <input type="number" id="start">
+
+        <br><br>
+
+        <label>Enter Ending Number:</label>
+        <input type="number" id="end">
+
+        <br><br>
+
+        <button type="button" onclick="printNumbers()">
+            Print Numbers
+        </button>
+    </form>
+
+    <script>
+
+        function printNumbers() {
+
+            let start = Number(document.getElementById("start").value);
+            let end = Number(document.getElementById("end").value);
+
+            document.write("<h2>Numbers:</h2>");
+
+            for (let i = start; i <= end; i++) {
+
+                document.write(i + "<br>");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+input:
+
+Starting Number: 1
+Ending Number: 10
+
+output:
+Numbers:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+4. FOR Loop Practical Programs
+Practical 2: Multiplication Table
+Question: Accept a number from the user and print its multiplication table.
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Table</title>
+</head>
+<body>
+
+    <h2>Multiplication Table</h2>
+
+    <form>
+        Enter Number:
+        <input type="number" id="num">
+
+        <br><br>
+
+        <button type="button" onclick="table()">
+            Generate Table
+        </button>
+    </form>
+
+    <script>
+
+        function table() {
+
+            let num = Number(document.getElementById("num").value);
+
+            document.write("<h2>Table of " + num + "</h2>");
+
+            for (let i = 1; i <= 10; i++) {
+
+                document.write(
+                    num + " x " + i + " = " + (num * i) + "<br>"
+                );
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+Practical 3: Print Even Numbers
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Even Numbers</h2>
+
+    <form>
+        Enter Ending Number:
+        <input type="number" id="num">
+
+        <button type="button" onclick="evenNumbers()">
+            Print Even Numbers
+        </button>
+    </form>
+
+    <script>
+
+        function evenNumbers() {
+
+            let num = Number(document.getElementById("num").value);
+
+            document.write("<h2>Even Numbers:</h2>");
+
+            for (let i = 1; i <= num; i++) {
+
+                if (i % 2 === 0) {
+
+                    document.write(i + "<br>");
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+5. WHILE Loop
+Definition: The while loop executes a block of code repeatedly as long as the given condition is true.
+Syntax
+
+initialization;
+
+while (condition) {
+
+    // Statements
+
+    increment/decrement;
+
+}
+
+Practical 5: Print 1 to 10 using While Loop
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>While Loop Example</h2>
+
+    <form>
+        Enter Ending Number:
+        <input type="number" id="num">
+
+        <button type="button" onclick="printNumbers()">
+            Print Numbers
+        </button>
+    </form>
+
+    <script>
+
+        function printNumbers() {
+
+            let num = Number(document.getElementById("num").value);
+
+            let i = 1;
+
+            document.write("<h2>Numbers:</h2>");
+
+            while (i <= num) {
+
+                document.write(i + "<br>");
+
+                i++;
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+Practical 6: Reverse Counting:
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Reverse Counting</h2>
+
+    <form>
+        Enter Starting Number:
+        <input type="number" id="num">
+
+        <button type="button" onclick="reverseCount()">
+            Start
+        </button>
+    </form>
+
+    <script>
+
+        function reverseCount() {
+
+            let i = Number(document.getElementById("num").value);
+
+            document.write("<h2>Reverse Counting:</h2>");
+
+            while (i >= 1) {
+
+                document.write(i + "<br>");
+
+                i--;
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+6. DO-WHILE Loop
+Definition: The do-while loop executes the code at least once, even if the condition is false.
+Syntax:
+
+initialization;
+
+do {
+
+    // Statements
+
+    increment/decrement;
+
+} while (condition);
+
+
+Practical 7: Print 1 to 10 using Do-While
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Do While Loop</h2>
+
+    <form>
+        Enter Ending Number:
+        <input type="number" id="num">
+
+        <button type="button" onclick="printNumbers()">
+            Print Numbers
+        </button>
+    </form>
+
+    <script>
+
+        function printNumbers() {
+
+            let num = Number(document.getElementById("num").value);
+
+            let i = 1;
+
+            document.write("<h2>Numbers:</h2>");
+
+            do {
+
+                document.write(i + "<br>");
+
+                i++;
+
+            } while (i <= num);
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+Difference Between for, while and do-while
+
+| Feature | for | while | do-while |
+|--------|--------|--------|--------|
+| Initialization | Inside loop | Before loop | Before loop |
+| Condition | Before execution | Before execution | After execution |
+| Increment | Usually inside header | Inside body | Inside body |
+| Minimum execution | 0 times | 0 times | 1 time |
+| Best use | Known repetitions | Condition-based repetition | At least one execution required |
+
+
+8. FOR-IN Loop
+Definition: The for...in loop is used to iterate over the enumerable property keys of an object.
+Syntax
+
+for (let key in object) {
+
+    // Statements
+
+}
+
+Practical 8: Display Student Details
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Student Information</h2>
+
+    <button onclick="displayStudent()">
+        Display Student
+    </button>
+
+    <script>
+
+        function displayStudent() {
+
+            let student = {
+                name: "Rahul",
+                age: 22,
+                course: "Python",
+                city: "Hyderabad"
+            };
+
+            document.write("<h2>Student Details</h2>");
+
+            for (let key in student) {
+
+                document.write(
+                    key + " : " + student[key] + "<br>"
+                );
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+9. FOR-OF Loop
+Definition: The for...of loop is used to iterate over the values of iterable objects such as arrays and strings.
+Syntax:
+
+for (let value of iterable) {
+
+    // Statements
+
+}
+
+Practical 9: Display Course Names
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Course List</h2>
+
+    <button onclick="displayCourses()">
+        Show Courses
+    </button>
+
+    <script>
+
+        function displayCourses() {
+
+            let courses = [
+                "Python",
+                "Java",
+                "React JS",
+                "Data Science",
+                "SQL"
+            ];
+
+            document.write("<h2>Available Courses</h2>");
+
+            for (let course of courses) {
+
+                document.write(course + "<br>");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+10. Nested Loops
+Definition: A loop inside another loop is called a nested loop.
+Syntax:
+
+for (let i = 1; i <= 3; i++) {
+
+    for (let j = 1; j <= 3; j++) {
+
+        document.write("* ");
+
+    }
+
+    document.write("<br>");
+
+}
+
+Practical 10: Number Pattern
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Number Pattern</h2>
+
+    <form>
+        Enter Rows:
+        <input type="number" id="rows">
+
+        <button type="button" onclick="printPattern()">
+            Print Pattern
+        </button>
+    </form>
+
+    <script>
+
+        function printPattern() {
+
+            let rows = Number(document.getElementById("rows").value);
+
+            for (let i = 1; i <= rows; i++) {
+
+                for (let j = 1; j <= i; j++) {
+
+                    document.write(j + " ");
+
+                }
+
+                document.write("<br>");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+11. Important Loop Control: Infinite Loop
+An infinite loop is a loop that never ends because its condition always remains true or is never made false.
+
+Example:
+
+let i = 1;
+
+while (i <= 5) {
+
+    document.write(i);
+
+    // Missing i++
+
+}
+
+let i = 1;
+
+while (i <= 5) {
+
+    document.write(i);
+
+    // Missing i++
+
+}
+
+====================================
+Break and Continue Statements
+=====================================
+1.break
+2.continue
+
+1. What is the Break Statement?
+Definition: The break statement is used to terminate or stop the execution of a loop immediately.
+
+When JavaScript encounters break, it exits the current loop and executes the code after the loop.
+Syntax:
+
+for (initialization; condition; increment) {
+
+    if (condition) {
+        break;
+    }
+
+}
+
+
+example:
+
+Simple example:
+for (let i = 1; i <= 10; i++) {
+
+    if (i == 5) {
+        break;
+    }
+
+    document.write(i + "<br>");
+
+}
+
+Complete HTML + JavaScript Code
+==================================
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Break Statement</title>
+</head>
+<body>
+
+    <h2>Break Statement Example</h2>
+
+    <form>
+
+        Enter Starting Number:
+        <input type="number" id="start">
+
+        <br><br>
+
+        Enter Ending Number:
+        <input type="number" id="end">
+
+        <br><br>
+
+        Enter Stop Number:
+        <input type="number" id="stop">
+
+        <br><br>
+
+        <button type="button" onclick="printNumbers()">
+            Print Numbers
+        </button>
+
+    </form>
+
+    <script>
+
+        function printNumbers() {
+
+            let start = Number(document.getElementById("start").value);
+            let end = Number(document.getElementById("end").value);
+            let stop = Number(document.getElementById("stop").value);
+
+            document.write("<h2>Output:</h2>");
+
+            for (let i = start; i <= end; i++) {
+
+                if (i == stop) {
+                    break;
+                }
+
+                document.write(i + "<br>");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+4. What is the Continue Statement?
+Definition: The continue statement is used to skip the current iteration of a loop and move to the next iteration.
+
+It does not terminate the entire loop.
+Syntax:
+
+for (initialization; condition; increment) {
+
+    if (condition) {
+        continue;
+    }
+
+    // Remaining statements
+
+}
+
+for (let i = 1; i <= 5; i++) {
+
+    if (i == 3) {
+        continue;
+    }
+
+    document.write(i + "<br>");
+
+}

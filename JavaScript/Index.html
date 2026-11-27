@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="javascript/text">
+        document.writeln("subhan");
+        console.log("shaik");
+        function f1(){
+            var i=10;  // local variable.
+            document.writeln(i);
+        }
+        var j=20;
+        function f2(){
+          document.write(j);
+        }
+        f1();
+        f2();
+        var a=100;
+        var b= 12.5;
+        var c= True;
+        var d = null;
+        var e;
+        document.writeln(a);
+        document.writeln(b);
+        document.writeln(c);
+        document.writeln(d);
+        document.writeln(e);
+        var date = new Date();
+        var h= date.getHours();
+        var m = date.getMinutes();
+        var s = date.getSeconds();
+        document.write(date);
+        document.writeln(h + ":" +m+ ":" +s);
+
+        // By using string literal
+        emp={
+            eid :101;
+            ename : "subhan";
+            esal : 10000
+        };
+        document.writeln("emp id:"+emp.eid+"<br>");
+        document.writeln("emp id:"+emp.ename+"<br>");
+        document.writeln("emp id:"+emp.esal+"<br>");
+     
+        // By creating instance of an object
+        var emp=new object();
+        emp.eid = 102;
+        emp.ename ="sufi";
+        emp.esal = 20000;
+        document.writeln("emp id:"+emp.eid+"<br>");
+        document.writeln("emp id:"+emp.ename+"<br>");
+        document.writeln("emp id:"+emp.esal+"<br>");
+
+        //By using Object Constructor
+        function emp(eid,ename,esal){
+            This.eid = eid;
+            This.ename = ename;
+            This.esal = esal;
+        }
+        e=new emp(103,"shaik",25000);
+        document.writeln("emp id:"+e.eid+"<br>");
+        document.writeln("emp id:"+e.ename+"<br>");
+        document.writeln("emp id:"+e.esal+"<br>");
+
+        //If statement
+        var k=100;
+        if(k>50){
+            document.writeln("its true");
+        }
+
+        //If else
+        if(k<20){
+            document.writeln("its false");
+        }
+        else{
+            document.writeln("its true");
+        }
+
+        //If-else-if
+        var age = 20;
+        if(age>18){
+            document.writeln("eligible for vote");
+        }
+        else if(age==18){
+            document.writeln("apply for vote");
+        }
+        else{
+            document.writeln("not eligble for vote");
+        }
+
+        //Switch Case
+        var alphabet=prompt("enter the alphabet");
+        switch(alphabet){
+            case 'a' : document.writeln("its a vowel");
+                       break;
+            case 'e' : document.writeln("its a vowel");
+                       break;
+            case 'i' : document.writeln("its a vowel");
+                       break;
+            case 'o' : document.writeln("its a vowel");
+                       break;
+            case 'u' : document.writeln("its a vowel");
+                       break;
+            default : document.write("consonent");
+        }
+
+        // do-while loop
+        var t=1;
+        do{
+            document.writeln(t);
+            t++;
+        }while(t<=10);
+
+        // while loop
+        var s=1,sum=0;
+        while(s<=10){
+            sum+=s;
+            s++;
+        }
+        document.write(sum);
+
+        // for loop
+        var n=10;
+        for(var i=1;i<=n;i++){
+            document.write(i);
+        }
+
+        // for in loop
+        var arr=[10,20,30];
+        for(var i in arr){
+            document.write(arr[i]);
+        }
+
+        // Named function
+        function subhan(){
+            document.writeln("my name is subhan");
+        }
+        subhan();
+
+        //Anonymous function
+        var f3 = function(){
+             document.writeln("my name is shaik subhan");
+        }
+        f3();
+
+        //Arrow function
+        var f4=()=>{
+             document.writeln("my name is subhan");
+        }
+        f4();
+
+        // By using array literal
+        var ar=[10,20,30,40,50];
+        for (var i=0;i<arr.length;i++){
+             document.writeln(ar[i]+" ");
+        }
+
+        //By creating instance of an array
+        var array = new Array();
+        array[0]=100;
+        array[1]=200;
+        array[3]=300;
+        for (var i in array){
+             document.writeln(array[i]);
+        }
+
+        //By creating array Constructor
+        var arr=new array(1000,2000,3000,4000);
+        for(var j in arr){
+             document.writeln(arr[j]+" ");
+        }
+
+        //By using string literal
+        var str1 = "subhan";
+         document.writeln(str1 + "<br>");
+
+        //By creating instance of a string
+        var str = new string("subhan");
+        document.write(str);
+        document.writeln(str.length);
+
+        //alert()
+        function call(){
+            alert("welcome to hyd");
+        }
+
+        //conform()
+        function conf(){
+            var v=conform("do you want to delete?");
+            if(v==True){
+                alert("ok");
+            }
+            else{
+                alert("cancel");
+            }
+        }
+        
+        //prompt()
+        function promp(){
+            var y = prompt("who are you");
+            alert("welcome:"+y);
+        }
+
+        //inner width and inner height
+        var h=window.innerheight;
+        var w = window.innerwidth;
+        document.writeln(h);
+        document.write(w);
+         
+        //localstore
+        localstorage.setItem("firstname","shaik");
+        localstorage.setItem("lastname","subhan");
+        document.write(localstorage.getItem("firstname"+"<br>"));
+        document.write(localstorage.getItem("lastname"+"<br>"));
+        localstorage.removeItem("firstname");
+        localstorage.clear();
+
+        //sessionstorage
+        sessionstorage.setItem("name","subhan");
+        sessionstorage.setItem("age",22);
+        document.write(sessionstorage.getItem("age"));
+        document.write(sessionstorage.getItem("name"));
+        sessionstorage.clear();
+    </script>
+</head>
+<body>
+    <button onclick="call()">click here</button>
+    <button onclick="conf()">click </button>
+    <button onclick="promp()">click me</button>
+</body>
+</html>
+    

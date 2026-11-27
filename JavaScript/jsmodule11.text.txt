@@ -1,0 +1,262 @@
+JavaScript Module 12: Functions
+==================================
+1. What is a Function in JavaScript?
+A function is a block of code that performs a specific task. We can write the code once and use it multiple times whenever required.
+
+Real-time example:
+
+Think about a calculator. Whenever you want to add two numbers, you perform the addition operation. Instead of writing addition code repeatedly, we create one function and call it whenever needed.
+
+Definition: A function is a reusable block of code designed to perform a particular task.
+Why do we use functions?
+1. Code reusability.
+2. Reduces code repetition.
+3. Makes code easy to understand.
+4. Makes debugging easier.
+5. Divides a large program into smaller parts.
+2. Function Syntax
+
+function functionName() {
+    // Code to execute
+}
+
+// Function call
+functionName();
+
+
+example:
+
+function welcome() {
+    document.write("Welcome to JavaScript");
+}
+
+welcome();
+
+
+First Practical: Function with HTML Button
+Task: When the student clicks the button, display a welcome message.
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Function</title>
+</head>
+<body>
+
+    <h2>Welcome to JavaScript Functions</h2>
+
+    <button type="button" onclick="welcome()">
+        Click Here
+    </button>
+
+    <script>
+        function welcome() {
+            document.write("Welcome to Fortune IT");
+        }
+    </script>
+
+</body>
+</html>
+
+=====================================================
+Types of Functions Based on Parameters and Return Values
+For beginners, understand these four basic combinations first.
+Type	Parameters	Return value
+Type 1	No	No
+Type 2	Yes	No
+Type 3	No	Yes
+Type 4	Yes	Yes
+
+
+Type 1: Function without Parameters and without Return
+Example: Display a simple message.
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Welcome Message</h2>
+
+    <button type="button" onclick="showMessage()">
+        Show Message
+    </button>
+
+    <script>
+        function showMessage() {
+            document.write("Hello Students!");
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+Type 2: Function with Parameters and without Return
+What are parameters?
+
+Parameters are variables written inside the function definition to receive values.
+
+What are arguments?
+
+Arguments are actual values passed when calling the function.
+
+Real-time example: Display a student's name.
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Student Welcome Form</h2>
+
+    Student Name:
+    <input type="text" id="studentName">
+
+    <button type="button" onclick="welcomeStudent()">
+        Submit
+    </button>
+
+    <script>
+        function welcome(name) {
+            document.write("Welcome " + name);
+        }
+
+        function welcomeStudent() {
+            let student = document.getElementById("studentName").value;
+
+            welcome(student);
+        }
+    </script>
+
+</body>
+</html>
+
+
+Type 3: Function without Parameters but with Return
+What is return?
+
+The return statement sends a value back from a function to the place where the function was called.
+
+Example: Calculate a fixed value.
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Function Return Example</h2>
+
+    <button type="button" onclick="showResult()">
+        Calculate
+    </button>
+
+    <script>
+        function getNumber() {
+            return 100;
+        }
+
+        function showResult() {
+            let result = getNumber();
+
+            document.write("Result is: " + result);
+        }
+    </script>
+
+</body>
+</html>
+
+
+Type 4: Function with Parameters and with Return
+This is one of the most important function types.
+
+Example: Add two numbers entered through an HTML form.
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Addition Using Function</title>
+</head>
+<body>
+
+    <h2>Addition Calculator</h2>
+
+    Enter First Number:
+    <input type="number" id="num1">
+
+    <br><br>
+
+    Enter Second Number:
+    <input type="number" id="num2">
+
+    <br><br>
+
+    <button type="button" onclick="calculateAddition()">
+        Add Numbers
+    </button>
+
+    <script>
+        function add(a, b) {
+            return a + b;
+        }
+
+        function calculateAddition() {
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+
+            let result = add(n1, n2);
+
+            document.write("Addition = " + result);
+        }
+    </script>
+
+</body>
+</html>
+
+
+5. Function with Multiple Parameters
+We can pass multiple values to a function.
+
+Example: Student Details
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Student Details</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <br><br>
+
+    <input type="number" id="age" placeholder="Enter Age">
+    <br><br>
+
+    <input type="text" id="course" placeholder="Enter Course">
+    <br><br>
+
+    <button type="button" onclick="displayStudent()">
+        Submit
+    </button>
+
+    <script>
+        function studentDetails(name, age, course) {
+            document.write("Student Name: " + name + "<br>");
+            document.write("Student Age: " + age + "<br>");
+            document.write("Student Course: " + course);
+        }
+
+        function displayStudent() {
+            let name = document.getElementById("name").value;
+            let age = Number(document.getElementById("age").value);
+            let course = document.getElementById("course").value;
+
+            studentDetails(name, age, course);
+        }
+    </script>
+
+</html>
